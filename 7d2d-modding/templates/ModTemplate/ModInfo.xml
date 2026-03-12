@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+    <Name value="ModTemplate" />
+    <DisplayName value="MOD 模板" />
+    <Description value="七日杀 MOD 开发模板项目" />
+    <Author value="你的名字" />
+    <Version value="0.1.0" />
+    <Website value="" />
+</xml>
